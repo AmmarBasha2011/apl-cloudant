@@ -3,7 +3,7 @@
  "package": "cloudant",
  "version": "1.0.0",
  "title": "مكتبة cloudant للغة APL",
- "description": "مكتبة cloudant للغة APL. كلمات عربية للغة APL تلف حزمة cloudant.",
+ "description": "التعامل مع Cloudant وCouchDB بأسماء عربية: إعادة المحاولة عند 429، ومعالجة الأخطاء.",
  "entry": "cloudant_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
